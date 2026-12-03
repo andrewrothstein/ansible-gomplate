@@ -1,6 +1,6 @@
 ---
 # defaults file for gomplate
-gomplate_ver: 4.3.2
+gomplate_ver: 5.3.1
 gomplate_slim: false
 gomplate_arch_map:
   386: 386
@@ -276,3 +276,147 @@ gomplate_checksums:
     windows-amd64: sha256:57d0adff2265032296cb90b737fe9374e0733f4c02e16876d643f032da245f3d
     # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.2/gomplate_windows-386.exe
     windows-386: sha256:f7c6dd0b2a431759802469dbc891c138956abaaec3560d06b8a6d1ec3d918492
+  # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/checksums-v4.3.3_sha256.txt
+  '4.3.3':
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_freebsd-amd64
+    freebsd-amd64: sha256:5b62f06ec274516570755f0f321ad975726f0f8c391634a782cd7a4ade560641
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_linux-amd64
+    linux-amd64: sha256:ca281666e86f2f09218c1653e1908f572c0e349e9de64cb4ea93ade9333f0596
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_linux-386
+    linux-386: sha256:01f09b4b6ac03a403995dd599d5a2b861b77d4c301334aa26ac4643d54ce9a18
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_linux-armv6
+    linux-armv6: sha256:5d234aae801d2bf021415fb0145cd58b63edd427babfd98653868bb58affd5ca
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_linux-armv7
+    linux-armv7: sha256:0078b956ed06e15e3419356d0270b2284aecc94bcaf069f96342dbce2aa4d613
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_linux-arm64
+    linux-arm64: sha256:25bd73720ff470cec0dfaa31ca2c436b30f86142db9af68382ce64e0f3e7b9c5
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_darwin-amd64
+    darwin-amd64: sha256:3bd05501b63c407d7647a14cc1e37bf04f8bb40de90e9d5ac80598e45a658235
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_darwin-arm64
+    darwin-arm64: sha256:a3f6dd646d73840737e98fec6296e5c9ca95fcdd21fbdd0f4591aceab06f926d
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_solaris-amd64
+    solaris-amd64: sha256:b6940a11575089185d316241468957997a639808c0479c415904459c87188717
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_windows-amd64.exe
+    windows-amd64: sha256:56c968732cf0554ffc8400e25f68d3b7c828d399a925f12d3ff90cb7a052988c
+    # https://github.com/hairyhenderson/gomplate/releases/download/v4.3.3/gomplate_windows-386.exe
+    windows-386: sha256:040b5310bf9533cb6c4970bf700bad952298c5eeb60d09fc36441f08d4c5b973
+  # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/checksums-v5.0.0_sha256.txt
+  '5.0.0':
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_freebsd-amd64
+    freebsd-amd64: sha256:0e98a895d369669a5e5285ce2cb5e3ed73d9f2db51f31c3c00be06d09e47fedd
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_linux-amd64
+    linux-amd64: sha256:084469b46bd5d7da3acd7a8255fac1fb31d3fe054d717c3d4850f14624fbb177
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_linux-386
+    linux-386: sha256:2d5d839ee5422f6817814cca2b84066e54b507bd0255f1f2891a53cb31bb50e2
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_linux-armv6
+    linux-armv6: sha256:b51c1ab8bfae93a02a8168c3c32f92c8c818072c71bd4fc15a2e1fe8ac76e7bf
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_linux-armv7
+    linux-armv7: sha256:bfc899eb78681535878d4a7f53b0e84cefbd7cd6ca2debca59872013149369f9
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_linux-arm64
+    linux-arm64: sha256:a5759bf822b9b350e31633481af63d0fedcfc6f8837470abd9bf0223729b8a51
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_darwin-amd64
+    darwin-amd64: sha256:eb885d994eb63170fe1e3c58e022df40e86eb342f24c910df6d0f58dff39610e
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_darwin-arm64
+    darwin-arm64: sha256:89187f06c3d4cf6af7ae764a9efd37c5749f77bf1238435083215f9924fa9b02
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_solaris-amd64
+    solaris-amd64: sha256:c0ead8d6075c785605b49d5421e17d7db51d08a912ede51a748f4e4b31ce7efa
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_windows-amd64.exe
+    windows-amd64: sha256:09cf74195b995edac737568f92ecb130de69c68aa99bcf5b2be0aacbce29cf50
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.0.0/gomplate_windows-386.exe
+    windows-386: sha256:5c22c0211c3e82149b0f8abc47bf15dd0cbbb6f77469d92b377034381c37c862
+  # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/checksums-v5.1.0_sha256.txt
+  '5.1.0':
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_freebsd-amd64
+    freebsd-amd64: sha256:2e9090a411037661312f4e75a8289bda33ff529106ec9867aeeac529f1f2acd5
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_linux-amd64
+    linux-amd64: sha256:b48d0eae35540fa0dff0c69372b59a6f8f146e3cf5df77b775670894e14b3315
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_linux-386
+    linux-386: sha256:e93e3bbbee88d88158ebdee419e0654c603bcd968437ef5ebafd3809cdde4880
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_linux-armv6
+    linux-armv6: sha256:05113ca790722cf999dee87bc778b9c4ed2687426b517a6922dfe9a7d1f61000
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_linux-armv7
+    linux-armv7: sha256:35297745b95f70afbd0c272b629f8098b92b641f87caf87619b85d239bfe4e68
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_linux-arm64
+    linux-arm64: sha256:7677c41d171d25f87a0890201f6b261729c4bf1ab793237dbb33a4c1b0585c07
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_darwin-amd64
+    darwin-amd64: sha256:11a1e205a55703797bfdf66ca820ddbe5007db86f96f441d8db7f0d734633b7a
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_darwin-arm64
+    darwin-arm64: sha256:19641d717b9e82ce12f65fbca6408f804f8cdbe8ba5975567f19198cfd6a2aec
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_solaris-amd64
+    solaris-amd64: sha256:63dda0bbf179d3b305b5caee42870ccac7b545080f1b0d5383b76875a07c9369
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_windows-amd64.exe
+    windows-amd64: sha256:4e089caf4aa57bdbb0017516ad65f74150cc47fd462771778c3b2ee18e3a95b3
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.1.0/gomplate_windows-386.exe
+    windows-386: sha256:d0e9129305b52e7a7893906ed5f49b1267cb2b8a4043f566ef648f3e1ba79cab
+  # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/checksums-v5.2.0_sha256.txt
+  '5.2.0':
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_freebsd-amd64
+    freebsd-amd64: sha256:b2036df755ad4c014d0b995503b66e0c9ee33c26ebbc5a670c2a6ef5ab77eb4a
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_linux-amd64
+    linux-amd64: sha256:a235564c12f12e755c06e3ab2af414ab1e3f5b1f142eb82ea2d8086145670a81
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_linux-386
+    linux-386: sha256:8eafae351f55350fc4ef968adadfe24398e3fd8925335bb3ba182f62be7b5a3c
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_linux-armv6
+    linux-armv6: sha256:856b3f9d45f1a3fa4bab41414bbea3456a2ea0be79b43b91eae43f945b41d3a4
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_linux-armv7
+    linux-armv7: sha256:11d76a2843ad36232b372555424f1bc0a258e66259c358c9f3f5b3627bf373af
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_linux-arm64
+    linux-arm64: sha256:f445888455c30fa80a3ddce1643baadcdbe1a0207eb6c0de300a38a2c3fb64a2
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_darwin-amd64
+    darwin-amd64: sha256:a02249bfc8f4b04884206541bece6d17f704cd16a15c942a5dbc99c716aabb9a
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_darwin-arm64
+    darwin-arm64: sha256:c98586205d84e2c6af7d3efa86ae11071aaafda81f592bc979f822638a9d4ec1
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_solaris-amd64
+    solaris-amd64: sha256:a98ed85a9fa55bd0ffdd603bd7a77a1ad5f58e7b6e09fee86ce379d9dcf9bcb1
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_windows-amd64.exe
+    windows-amd64: sha256:5fc33639e7e859befaab660d21563abe60f5810e8f98419e472599d81c06c736
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.2.0/gomplate_windows-386.exe
+    windows-386: sha256:86d5c99d355743e445fb8d3861e609cce567e8df2b79c5de788e2aa04c71a6cc
+  # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/checksums-v5.3.0_sha256.txt
+  '5.3.0':
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_freebsd-amd64
+    freebsd-amd64: sha256:b33a8030ab5f9bc1ef9e38486f11c56b4d4ff1899c860a9ef56830737105b98b
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_linux-amd64
+    linux-amd64: sha256:4491839aa6b651cfdd3db724a2632fa91f42b9db10aa8247f90ba8d14d7739ed
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_linux-386
+    linux-386: sha256:ddd0fd32b65dce0895188db117dda6f5522a12f60d0a75a72cf30f9d13ca7a00
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_linux-armv6
+    linux-armv6: sha256:eff5eb1f869af45be44c7538b122b669f74ce2d24fcf8080b3ea4e1767666266
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_linux-armv7
+    linux-armv7: sha256:754614de610c24a1fd51ed605b8ebe2d90612adabb612d50205f2d161dfae92c
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_linux-arm64
+    linux-arm64: sha256:dc551cd9d4b9eb194fc1f24d957fa93498ab7fc0ee85d5f933b54e4021349475
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_darwin-amd64
+    darwin-amd64: sha256:51eaf9949d612316afbf5612918b95af553668e5e476fc3bba8b556436da1532
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_darwin-arm64
+    darwin-arm64: sha256:c17afbcc42462392d69c09a0de817e45bda59e0a067b75b69a3fad1402c69d7f
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_solaris-amd64
+    solaris-amd64: sha256:0b0318475b6f3f4369890f3c0f3686bca6e116d1c2b986ef7f4d6f057ac5337a
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_windows-amd64.exe
+    windows-amd64: sha256:49ab3cfecaf3e5c5953e8e7e02a16046994f2c40251867455b9cc87c87f23644
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.0/gomplate_windows-386.exe
+    windows-386: sha256:04b34e2d30c7acf69c430b4d6a6fd7a954cda068ef4953cec4e52060619391f7
+  # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/checksums-v5.3.1_sha256.txt
+  '5.3.1':
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_freebsd-amd64
+    freebsd-amd64: sha256:ec269961af6e1520780f80a2eff38c631105b42a2ed263a9f5c81650c5069468
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_linux-amd64
+    linux-amd64: sha256:2a618bfb02a54dd3c76d92ae4375ccc1f33eeb0545d6565ea7c3388359cb93f8
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_linux-386
+    linux-386: sha256:ba1ae711222db0cb89fc9d3d3de1d807cdc7fcce3636e3533cb5575d2756704b
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_linux-armv6
+    linux-armv6: sha256:eb4afd5a228766cdf01cb863ad79decf2d51328406d36fa8160b0f0d51ef47ad
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_linux-armv7
+    linux-armv7: sha256:d9d2d1880ef5283f841b60408ec1be23801997120194a71d259a4d29c40d8db9
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_linux-arm64
+    linux-arm64: sha256:d00242bd08eda5badcea34491b392437237722e7d7e00f8ed05686124a43f61b
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_darwin-amd64
+    darwin-amd64: sha256:d4696f43b04a28ecdd920ad3a90889f979fdade4c437278eac081bf9cbbd52b6
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_darwin-arm64
+    darwin-arm64: sha256:5323cadb7db2c5b14e63e5d5196eaa0bb5d43a53d1fde7a69287f86949870720
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_solaris-amd64
+    solaris-amd64: sha256:2d1bbbe6ea41cdaadebbba82cb2884ff02938f69b64feffc7d4991738f16ccf2
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_windows-amd64.exe
+    windows-amd64: sha256:120e463152680fb26da7f59fa883f26298abd44ba754b3934c26d4cd8ae9ee7a
+    # https://github.com/hairyhenderson/gomplate/releases/download/v5.3.1/gomplate_windows-386.exe
+    windows-386: sha256:1b2116b3af269a517e658581496497b6e6662cc8572ce1e4b1700474f060f3ef
