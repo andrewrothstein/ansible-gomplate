@@ -54,6 +54,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows 386 .exe
 }
 
-for v in "${@:-5.3.1}"; do
+for v in "${@:-5.3.3}"; do
     dl_ver "$v"
 done
